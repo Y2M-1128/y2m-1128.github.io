@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+ <html lang="zh-CN">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>校园便民工具</title>
+     <style>
+         *{margin: 0;padding: 0;box-sizing: border-box;font-family: "微软雅黑";}
+         body{background: #f0f4ff;padding: 20px;line-height: 1.6;}
+         .container{max-width: 600px;margin: 0 auto;background: white;border-radius: 15px;padding: 30px;box-shadow: 0 5px 15px #cce0ff;}
+         h1{text-align: center;color: #2563eb;margin-bottom: 20px;}
+         .box{margin: 15px 0;padding: 15px;border: 1px solid #e2eaff;border-radius: 10px;}
+         button{width: 100%;padding: 12px;background: #2563eb;color: white;border: none;border-radius: 8px;font-size: 16px;margin-top: 10px;cursor: pointer;}
+         .tip{color: #666;margin-top: 20px;text-align: center;font-size: 14px;}
+     </style>
+ </head>
+ <body>
+     <div class="container">
+         <h1>大学生校园健康打卡平台</h1>
+         <div class="box">
+             <h3> 项目功能</h3>
+             <p>1. 每日健康状态快速登记</p>
+             <p>2. 校园防疫常识科普查询</p>
+             <p>3. 校园应急就医指引服务</p>
+         </div>
+         <div class="box">
+             <h3> 在线打卡</h3>
+             <button onclick="clock()">一键今日健康打卡</button>
+             <p id="msg"></p>
+         </div>
+         <div class="tip">手机扫码即可全程使用 · 自适应手机屏幕</div>
+     </div>
+     <script>
+         function clock(){
+             document.getElementById("msg").innerText = " 打卡成功！";
+         }
+     </script>
+ </body>
+ </html>
+
